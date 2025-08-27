@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: EmailAssistant
+
+gemini:
+  api:
+    url: ${GEMINI_API_URL}
+    key: AIzaSyBAYhUpvKqzvw1k0G7FJfuURheqbS0Y5ME
+
+

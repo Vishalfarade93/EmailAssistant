@@ -1,0 +1,31 @@
+{
+  "name": "Email Assistant",
+  "description": "AI powered email reply generator",
+  "version": "1.0",
+  "manifest_version": 3,
+  "permissions": ["activeTab", "storage"],
+  "host_permissions": [
+    "http://localhost:8080/*",
+    "*://mail.google.com/*"
+  ],
+  "action": {
+    "default_popup": "hello.html"
+  },
+  "icons": {
+    "12": "icons/12568825.png"
+  },
+  "content_scripts": [
+  {
+    "matches": ["*://mail.google.com/*"],
+    "css": ["content.css", "ai-button.css"],
+    "js": ["content.js"],
+    "run_at": "document_idle"
+  }
+],
+  "web_accessible_resources": [
+    {
+      "resources": ["icons/*"],
+      "matches": ["*://mail.google.com/*"]
+    }
+  ]
+}
